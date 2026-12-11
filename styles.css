@@ -339,7 +339,12 @@ html:has(dialog[open]) { overflow: hidden; }
 .articles li { border-top: 1px solid var(--line); }
 .articles li:last-child { border-bottom: 1px solid var(--line); }
 .articles a { display: grid; gap: 0.4rem 2rem; padding-block: 1.75rem; text-decoration: none; grid-template-columns: 1fr; }
-@media (min-width: 56rem) { .articles a { grid-template-columns: 7rem minmax(0, 6fr) minmax(0, 5fr); align-items: baseline; } }
+@media (min-width: 56rem) {
+  .articles { display: grid; grid-template-columns: 7rem max-content minmax(0, 1fr); column-gap: 2rem; }
+  .articles li,
+  .articles a { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; }
+  .articles a { align-items: baseline; column-gap: 2rem; }
+}
 .articles time { color: var(--muted); font-size: 0.8125rem; font-variant-numeric: tabular-nums; letter-spacing: 0.1em; }
 .articles h3 { font-size: clamp(1.0625rem, 1.7vw, 1.3125rem); letter-spacing: 0.06em; transition: color 0.3s var(--ease); }
 .articles a:hover h3 { color: var(--accent); }

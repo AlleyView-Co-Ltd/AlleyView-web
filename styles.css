@@ -353,13 +353,12 @@ html:has(dialog[open]) { overflow: hidden; }
 /* ---------- Footer ---------- */
 .site-footer { background: var(--ink); color: var(--label); padding-block: clamp(3.5rem, 9vw, 6rem) 2rem; --line: color-mix(in oklab, var(--label) 25%, transparent); }
 .site-footer h2 { font-size: clamp(1.5rem, 3.4vw, 2.5rem); letter-spacing: 0.1em; max-width: 20em; margin-bottom: 2rem; line-height: 1.7; text-wrap: balance; }
-.contact-note { opacity: 0.85; }
 .site-footer [hidden] { display: none; }
 .site-footer--slim { padding-block: 1.5rem; }
 .site-footer--slim .footer-meta { margin: 0; padding: 0; border: 0; }
 .site-footer--slim a { color: inherit; }
 .contact { margin: clamp(2.5rem, 6vw, 4rem) 0 0; display: grid; grid-template-columns: 1fr; border-top: 1px solid var(--line); }
-@media (min-width: 48rem) { .contact { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 48rem) { .contact { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .contact div { padding-block: 1.25rem; padding-right: 1.5rem; }
 .contact dt { font-size: 0.75rem; letter-spacing: 0.14em; opacity: 0.75; }
 .contact dd { margin: 0.2rem 0 0; font-family: var(--font-display); font-weight: 600; font-size: 1.125rem; word-break: break-all; }

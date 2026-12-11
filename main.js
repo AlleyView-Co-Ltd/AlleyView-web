@@ -1,13 +1,16 @@
-// Fill these in when the team has real channels. Leave a value empty to keep the honest "not provided" state.
-// line:  full URL, e.g. "https://line.me/R/ti/p/@yourid"
-// ig:    full URL, e.g. "https://www.instagram.com/yourhandle/"
-// email: address only, e.g. "hello@example.com"
-const CONTACT = { line: "", ig: "", email: "" };
+// ig: full profile URL. email: address only. The first filled channel is what the inquiry buttons open.
+const CONTACT = {
+  ig: "https://www.instagram.com/h.inx1210/",
+  email: "hinx1210@gmail.com",
+};
 
 (function () {
   const hrefFor = (key, value) => (key === "email" ? "mailto:" + value : value);
-  const labelFor = (key, value) =>
-    key === "email" ? value : value.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
+  const labelFor = (key, value) => {
+    if (key === "email") return value;
+    if (key === "ig") return "@" + value.replace(/\/$/, "").split("/").pop();
+    return value.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
+  };
 
   let primary = null;
   document.querySelectorAll("[data-contact]").forEach((el) => {

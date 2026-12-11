@@ -252,8 +252,6 @@ section { padding-block: clamp(3.5rem, 8vw, 7rem); }
 .service-text p { max-width: var(--measure); }
 .dots { list-style: none; margin: 1.25rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.2rem 1.25rem; color: var(--muted); font-size: 0.875rem; }
 .dots li::before { content: "・"; color: var(--accent); }
-.fineprint { margin-top: clamp(1.5rem, 4vw, 3rem); color: var(--muted); font-size: 0.8125rem; text-align: center; }
-
 .slip {
   grid-column: 1 / -1; position: relative; background: var(--label); border: 1px solid var(--line);
   display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; column-gap: 1.25rem;
